@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDF to Word By Yuvraj </title>
+    <style>
+        body { font-family: Arial; text-align: center; margin-top: 100px; }
+        .container { border: 1px solid #ccc; padding: 30px; width: 400px; margin: auto; border-radius: 10px; }
+        input[type=file] { margin: 10px 0; }
+        button { background-color: #4CAF50; color: white; padding: 10px 20px; border: none; cursor: pointer; border-radius: 5px; }
+        button:hover { background-color: #45a049; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>PDF to Word Converter by Yuvraj Shah</h2>
+        <form action="/convert" method="POST" enctype="multipart/form-data">
+            <input type="file" name="pdf_file" accept=".pdf" required><br>
+            <button type="submit">Convert</button>
+        </form>
+    </div>
+</body>
+</html>
